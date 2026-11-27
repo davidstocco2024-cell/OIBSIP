@@ -27,10 +27,13 @@ Perform a thorough EDA on a retail sales dataset and translate the findings into
 Python · pandas · NumPy · matplotlib · seaborn · Jupyter Notebook
 
 ## 📚 Reference & Methodology
-The exploratory data analysis structure, data loading, and cleaning workflows in this notebook draw on conceptual foundations and `pandas` idioms from:
-- ***Python for Data Analysis, 3rd Edition*** by Wes McKinney — Chapters 5 (*Getting Started with pandas*), 6 (*Data Loading, Storage, and File Formats*), and 7 (*Data Cleaning and Preparation*).
-- ***Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow*** by Aurélien Géron — Chapter 2 (*End-to-End Machine Learning Project*, initial data inspection and quality checks).
-- ***Practical Statistics for Data Scientists*** by Peter Bruce, Andrew Bruce, and Peter Gedeck — Chapter 1 (*Exploratory Data Analysis*).
+The data loading, cleaning, statistical analysis, visualization design, and business-driven EDA workflows in this notebook draw on concepts and techniques from:
+- ***Python for Data Analysis, 3rd Edition*** by Wes McKinney — tabular manipulation, type auditing, `to_datetime`, `Period`, `groupby`, and data cleaning/preparation.
+- ***Practical Statistics for Data Scientists*** by Peter Bruce, Andrew Bruce, and Peter Gedeck — exploratory data analysis, mean vs. median on skewed distributions, long tails, correlation vs. causation, and statistical pitfalls.
+- ***Python Data Science Handbook*** by Jake VanderPlas — technical figure construction in Matplotlib and Seaborn (`subplots`, `twinx`, `FuncFormatter`, and `triu` heatmaps).
+- ***Storytelling with Data*** by Cole Nussbaumer Knaflic and ***Fundamentals of Data Visualization*** by Claus O. Wilke — visual hierarchy, intentional color use (muted greys vs. alert accents), action-oriented titles, and clutter reduction.
+- ***Data Science for Business*** by Foster Provost and Tom Fawcett — business KPIs, unit economics, Pareto concentration, and distinguishing descriptive analysis from experimentation/A/B testing.
+- ***Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow*** by Aurélien Géron — end-to-end project structure and initial data inspection/quality checks.
 
 ## 📁 Project Structure
 ```
