@@ -27,13 +27,48 @@ Perform a thorough EDA on a retail sales dataset and translate the findings into
 Python · pandas · NumPy · matplotlib · seaborn · Jupyter Notebook
 
 ## 📚 Reference & Methodology
-The data loading, cleaning, statistical analysis, visualization design, and business-driven EDA workflows in this notebook draw on concepts and techniques from:
-- ***Python for Data Analysis, 3rd Edition*** by Wes McKinney — tabular manipulation, type auditing, `to_datetime`, `Period`, `groupby`, and data cleaning/preparation.
-- ***Practical Statistics for Data Scientists*** by Peter Bruce, Andrew Bruce, and Peter Gedeck — exploratory data analysis, mean vs. median on skewed distributions, long tails, correlation vs. causation, and statistical pitfalls.
-- ***Python Data Science Handbook*** by Jake VanderPlas — technical figure construction in Matplotlib and Seaborn (`subplots`, `twinx`, `FuncFormatter`, and `triu` heatmaps).
-- ***Storytelling with Data*** by Cole Nussbaumer Knaflic and ***Fundamentals of Data Visualization*** by Claus O. Wilke — visual hierarchy, intentional color use (muted greys vs. alert accents), action-oriented titles, and clutter reduction.
-- ***Data Science for Business*** by Foster Provost and Tom Fawcett — business KPIs, unit economics, Pareto concentration, and distinguishing descriptive analysis from experimentation/A/B testing.
-- ***Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow*** by Aurélien Géron — end-to-end project structure and initial data inspection/quality checks.
+
+The data loading, cleaning, statistical analysis, time series analysis, visualization design, and business-driven EDA workflows in this notebook draw on concepts and techniques from the following books:
+
+### Data Analysis & Python
+
+- **Python for Data Analysis, 3rd Edition** — Wes McKinney (O'Reilly). Tabular data manipulation, data cleaning, type auditing, `to_datetime`, `Period`, `groupby`, aggregation, time series operations, and rolling windows.
+- **Pandas for Everyone, 2nd Edition** — Daniel Y. Chen (Addison-Wesley). DataFrame operations, split-apply-combine workflows, grouping, aggregation, date and time manipulation, and practical pandas techniques.
+- **Python Data Science Handbook** — Jake VanderPlas (O'Reilly). NumPy, pandas, Matplotlib, Seaborn, and practical data science workflows.
+
+### Statistics & Time Series Analysis
+
+- **Practical Statistics for Data Scientists, 2nd Edition** — Peter Bruce, Andrew Bruce, and Peter Gedeck (O'Reilly). Exploratory data analysis, descriptive statistics, mean vs. median, skewed distributions, variability, correlation vs. causation, and statistical pitfalls.
+- **Time Series Forecasting in Python** — Marco Peixeiro (Manning Publications). Time series fundamentals, trend analysis, moving averages, seasonality, forecasting techniques, and temporal patterns.
+
+### Data Visualization & Storytelling
+
+- **Storytelling with Data** — Cole Nussbaumer Knaflic (Wiley). Visual hierarchy, intentional color use, action-oriented titles, effective chart design, and clutter reduction.
+- **Fundamentals of Data Visualization** — Claus O. Wilke (O'Reilly). Principles of effective data visualization, graphical perception, chart selection, and visual communication.
+
+### Business Analytics & Machine Learning
+
+- **Data Science for Business** — Foster Provost and Tom Fawcett (O'Reilly). Business KPIs, unit economics, Pareto concentration, predictive analytics, and distinguishing descriptive analysis from experimentation and A/B testing.
+- **Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow** — Aurélien Géron (O'Reilly). End-to-end machine learning project structure, initial data inspection, data preparation, and model development.
+
+### Application to This Project
+
+These references support the following analytical techniques implemented in the notebook:
+
+| Analytical Area | Key Concepts & Techniques |
+|---|---|
+| Data Cleaning | Missing values, duplicates, data types, data validation |
+| Exploratory Data Analysis | Descriptive statistics, distributions, skewness, outliers |
+| Data Aggregation | `groupby()`, `agg()`, `sum()`, `count()`, `nunique()` |
+| Time Series Analysis | `DatetimeIndex`, `PeriodIndex`, `Timedelta`, monthly and quarterly aggregation |
+| Moving Averages | `rolling()`, `mean()`, trend smoothing |
+| Growth Analysis | `pct_change()`, Quarter-over-Quarter (QoQ), Year-over-Year (YoY) |
+| Statistical Analysis | Mean, median, standard deviation, correlation |
+| Data Visualization | Matplotlib, Seaborn, heatmaps, time series charts |
+| Business Analysis | Revenue, profitability, discounts, returns, logistics, and customer segmentation |
+| Business Recommendations | Evidence-based decisions, KPI monitoring, and operational improvements |
+
+The methodology combines practical Python programming, statistical reasoning, data visualization principles, and business-oriented analytical thinking to transform raw e-commerce transactions into actionable insights.
 
 ## 📁 Project Structure
 ```
