@@ -51,6 +51,8 @@ The data loading, cleaning, statistical analysis, time series analysis, visualiz
 - **Data Science for Business** — Foster Provost and Tom Fawcett (O'Reilly). Business KPIs, unit economics, Pareto concentration, predictive analytics, and distinguishing descriptive analysis from experimentation and A/B testing.
 - **Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow** — Aurélien Géron (O'Reilly). End-to-end machine learning project structure, initial data inspection, data preparation, and model development.
 
+
+
 ### Application to This Project
 
 These references support the following analytical techniques implemented in the notebook:
@@ -69,6 +71,14 @@ These references support the following analytical techniques implemented in the 
 | Business Recommendations | Evidence-based decisions, KPI monitoring, and operational improvements |
 
 The methodology combines practical Python programming, statistical reasoning, data visualization principles, and business-oriented analytical thinking to transform raw e-commerce transactions into actionable insights.
+
+### Online References & Notebooks
+
+- **[Python for Data Analysis — Course Materials](https://github.com/bvanelli/python-for-data-analysis)** by Brunno Vanelli (GitHub).  
+  A collection of Jupyter notebooks and assignments covering Python fundamentals, NumPy, Pandas, and visualization. **Lesson 09 (Group Operations)** directly supports the `groupby`, `agg`, `melt`, and `pivot_table` workflows applied in Sections 5 and 6.
+
+- **[Python for Data Analysis, 3rd Edition — Chapter 10 Notebook](https://github.com/wesm/pydata-book/blob/3rd-edition/ch10.ipynb)** by Wes McKinney (GitHub).  
+  Executable companion notebook for *Chapter 10: Data Aggregation and Group Operations*. Covers split-apply-combine, named aggregation, `size()` vs `count()`, `dropna=False`, `unstack()`, and MultiIndex grouping—the exact mechanisms used to segment customers, rank products, and compute category shares.
 
 ## 📁 Project Structure
 ```
@@ -101,6 +111,7 @@ DataAnalytics-L1-EDARetailSales/
 | 4 | **Discounts don't increase volume** | Quantity stays ~1.5 units; profit per order drops ~35% at a 30% discount |
 | 5 | **East region is slower**; Fashion and Electronics have the most returns | 6.0 vs 4.0 delivery days; returns 8.3% (Fashion) and 7.3% (Electronics) |
 | 6 | Age and gender **don't differentiate** spending | AOV 159–179 across age groups; gender split 49% / 47% / 4% |
+
 
 ### Charts
 ![Time series](outputs/02_time_series_monthly_quarterly.png)
