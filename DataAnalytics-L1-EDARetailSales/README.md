@@ -1,6 +1,6 @@
-﻿# E-commerce Sales Analysis
+# E-commerce Sales Analysis
 
-Oasis Infobyte, Data Analytics Internship
+Oasis Infobyte - Data Analytics Internship
 
 Exploratory Data Analysis (EDA) of 34,500 e-commerce orders from September 2023 to September 2025.
 
@@ -70,23 +70,42 @@ DataAnalytics-L1-EDARetailSales/
 ├── data/
 │   └── ecommerce_sales_34500.csv
 ├── outputs/
+│   ├── 01_numeric_distributions.png
+│   ├── 02_time_series_monthly_quarterly.png
+│   ├── 03_seasonality.png
+│   ├── 04_demographics.png
+│   ├── 05_top10_products.png
+│   ├── 06_category_revenue.png
+│   ├── 07_pareto_concentration.png
+│   ├── 08_correlation.png
+│   ├── 09_additional_insights.png
+│   ├── category_summary.csv
+│   ├── monthly_summary.csv
+│   └── quarterly_summary.csv
 ├── eda_retail_sales.ipynb
 └── README.md
+```
 
-How to Run
+## How to Run
+
 Clone the repository and install the required libraries:
 
-bash
+```bash
 git clone https://github.com/davidstocco2024-cell/OIBSIP.git
 cd OIBSIP/DataAnalytics-L1-EDARetailSales
 pip install pandas numpy matplotlib seaborn scipy jupyter
-Download the dataset from Kaggle and place it inside the data/ folder.
+```
+
+Download the dataset from Kaggle and place it inside the `data/` folder.
 
 Run Jupyter Notebook:
 
-bash
+```bash
 jupyter notebook eda_retail_sales.ipynb
-Author
+```
+
+## Author
+
 David Stocco
 
-GitHub
+[GitHub](https://github.com/davidstocco2024-cell)
