@@ -72,3 +72,21 @@ DataAnalytics-L1-EDARetailSales/
 ├── outputs/
 ├── eda_retail_sales.ipynb
 └── README.md
+
+How to Run
+Clone the repository and install the required libraries:
+
+bash
+git clone https://github.com/davidstocco2024-cell/OIBSIP.git
+cd OIBSIP/DataAnalytics-L1-EDARetailSales
+pip install pandas numpy matplotlib seaborn scipy jupyter
+Download the dataset from Kaggle and place it inside the data/ folder.
+
+Run Jupyter Notebook:
+
+bash
+jupyter notebook eda_retail_sales.ipynb
+Author
+David Stocco
+
+GitHub
