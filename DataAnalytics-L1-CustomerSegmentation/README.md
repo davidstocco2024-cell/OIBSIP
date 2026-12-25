@@ -6,7 +6,7 @@ Task 2 of the Oasis Infobyte Data Analytics program.
 Group the customers of an online retailer by purchasing behaviour and recommend a marketing action for each group.
 
 ## Dataset
-[Online Retail Dataset (Kaggle)](https://www.kaggle.com/datasets/ulrikthygepedersen/online-retail-dataset): 541,909 transaction lines from December 2010 to December 2011. The CSV is not included in this repository.
+[Online Retail Dataset (Kaggle)](https://www.kaggle.com/datasets/ulrikthygepedersen/online-retail-dataset): 541,909 transaction lines from 1 December 2010 to 9 December 2011. The CSV is not included in this repository.
 
 ## Tech stack
 Python, pandas, NumPy, scikit-learn, matplotlib, seaborn, Google Colab
