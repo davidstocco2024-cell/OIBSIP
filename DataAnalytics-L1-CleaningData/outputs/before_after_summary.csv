@@ -1,0 +1,7 @@
+,Before,After
+Rows,100000,99006
+Missing values (excluding invalid dates),69971,47890
+Invalid dates,63381,62745
+Duplicate rows,994,0
+Blank / Unknown Customer_ID,4878,4830
+Blank / Unknown Transaction_Status,16679,16521
