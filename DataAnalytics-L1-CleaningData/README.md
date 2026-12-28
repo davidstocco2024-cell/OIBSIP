@@ -46,6 +46,11 @@ Fewer missing values does not mean data was recovered: much of the drop comes fr
 
 ```
 DataAnalytics-L1-CleaningData/
+├── data/
+│   ├── processed/
+│   │   └── clean_financial_transactions.csv
+│   └── raw/
+│       └── dirty_financial_transactions.csv
 ├── outputs/
 │   ├── before_after_summary.csv
 │   ├── price_distribution.png
@@ -55,11 +60,10 @@ DataAnalytics-L1-CleaningData/
 └── README.md
 ```
 
-The CSV files are not included in the repository.
 
 ## How to run
 
-1. Download the dataset from Kaggle and save it as `data/raw/dirty_financial_transactions.csv`.
+1. `data/raw/dirty_financial_transactions.csv` is already included in the repository (or can be re-downloaded from Kaggle).
 2. Install the dependencies and open the notebook:
 
 ```bash
