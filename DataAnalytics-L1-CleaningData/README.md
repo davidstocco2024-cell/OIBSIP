@@ -77,4 +77,4 @@ In Google Colab, set `BASE` to your project folder and run all cells.
 
 ## Author
 
-Ignacio David Stocco
+David Stocco
