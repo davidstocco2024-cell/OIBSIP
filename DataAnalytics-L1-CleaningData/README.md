@@ -1,13 +1,17 @@
-﻿# Task 3 · Data Cleaning: Financial Transactions
+# Task 3 · Data Cleaning: Financial Transactions
 
-Cleaning a deliberately messy dataset of 100,000 transactions into an analysis-ready file, documenting every decision.
+Oasis Infobyte Data Analytics Internship.
 
-**Tech stack:** Python, pandas, numpy, matplotlib, Jupyter Notebook
+Cleaning a messy dataset of 100,000 transactions while keeping the recorded values traceable.
+
+**Dataset:** [Dirty Financial Transactions (Kaggle)](https://www.kaggle.com/datasets/alfarisbachmid/dirty-financial-transactions-dataset)
+
+**Tools:** Python, pandas, Matplotlib, Jupyter Notebook / Google Colab
 
 ## Problems found
 
 - Truncated product names (46 variants of 5 products)
-- Inconsistent payment methods and statuses (`pay pal`, `PayPal `, `complete`, `Completed`)
+- Inconsistent payment methods and statuses
 - Impossible dates (`2023-13-01`, `2025-02-30`)
 - Negative quantities and prices, and `$` symbols in prices
 - Missing values: 33.5% of prices, 16.7% of statuses, about 5% in four other columns
@@ -17,50 +21,60 @@ Cleaning a deliberately messy dataset of 100,000 transactions into an analysis-r
 
 | Issue | Decision |
 |---|---|
-| Duplicates | Removed after standardising text |
-| Missing IDs | Rebuilt from row position |
-| Missing price and quantity | Median per product, with flag columns |
-| Missing customer and status | `Unknown` |
-| Invalid dates | `NaT`, with flag column |
-| Negative values | Absolute value (assumed sign error), with flag columns |
-| Outliers | IQR and Z-score; retained and flagged |
+| Duplicates | Removed exact duplicates, then checked again after cleaning |
+| Missing transaction IDs | Left missing; added `Record_ID` |
+| Missing quantity and price | Product median in separate `_Filled` columns, with flags |
+| Missing customer and status | Labeled `Unknown` |
+| Invalid dates | Set to `NaT`, with a flag column |
+| Negative values | Signs kept in the original columns; `_Filled` columns use absolute values |
+| Outliers | Flagged with IQR, not removed |
 
 ## Before vs. after
 
 | Metric | Before | After |
 |---|---|---|
 | Rows | 100,000 | 99,006 |
-| Null cells | 69,971 | 67,566 |
-| Null + invalid cells | 133,352 | 67,566 |
+| Missing values (excluding invalid dates) | 69,971 | 47,890 |
+| Invalid dates | 63,381 | 62,745 |
 | Duplicate rows | 994 | 0 |
-| Correct dtypes | 0/8 | 8/8 |
+| Blank / Unknown `Customer_ID` | 4,878 | 4,830 |
+| Blank / Unknown `Transaction_Status` | 16,679 | 16,521 |
 
-All remaining nulls are dates that cannot be recovered.
+Fewer missing values does not mean data was recovered: much of the drop comes from labeling blanks as `Unknown`.
 
 ## Project structure
 
 ```
-L1-CleaningData/
-├── data/
-│   ├── dirty_financial_transactions.csv
-│   └── clean_financial_transactions.csv
+DataAnalytics-L1-CleaningData/
 ├── outputs/
 │   ├── before_after_summary.csv
-│   └── distributions.png
-├── data_cleaning.ipynb
+│   ├── price_distribution.png
+│   └── quantity_distribution.png
+├── CleaningData.ipynb
 ├── requirements.txt
 └── README.md
 ```
 
+The CSV files are not included in the repository.
+
 ## How to run
+
+1. Download the dataset from Kaggle and save it as `data/raw/dirty_financial_transactions.csv`.
+2. Install the dependencies and open the notebook:
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook data_cleaning.ipynb
+jupyter notebook CleaningData.ipynb
 ```
+
+In Google Colab, set `BASE` to your project folder and run all cells.
 
 ## Limitations
 
 - Most dates are invalid, so time-series analysis is not reliable.
-- Use `Price_Imputed == False` for price and revenue analysis.
-- The sign correction is an assumption that should be confirmed with the data owner.
+- Treating negative values as sign errors is an unconfirmed assumption.
+- `_Filled` columns are exploratory estimates. Do not report revenue until negative values are clarified.
+
+## Author
+
+Ignacio David Stocco
